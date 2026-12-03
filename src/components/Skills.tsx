@@ -5,70 +5,77 @@ export default function Skills() {
 
   const skillCategories = [
     {
-      category: 'Cloud & DevOps',
-      color: 'from-green-400 to-green-500',
-      skills: [
-        { name: 'AWS', level: 85 },
-        { name: 'AWS EC2', level: 82 },
-        { name: 'AWS S3', level: 80 },
-        { name: 'AWS IAM', level: 78 },
-        { name: 'AWS Lambda', level: 80 },
-        { name: 'DynamoDB', level: 75 },
-        { name: 'Cloud Computing', level: 80 },
-      ],
-    },
-    {
       category: 'Programming',
       color: 'from-pink-400 to-pink-500',
       skills: [
-        { name: 'Python', level: 80 },
-        { name: 'Java', level: 70 },
+        { name: 'Python', level: 88 },
+        { name: 'Java', level: 72 },
+        { name: 'C', level: 70 },
         { name: 'JavaScript', level: 80 },
-        { name: 'C', level: 68 },
       ],
     },
     {
-      category: 'Web & Tools',
-      color: 'from-yellow-400 to-yellow-500',
-      skills: [
-        { name: 'React.js', level: 80 },
-        { name: 'Node.js', level: 75 },
-        { name: 'Tailwind CSS', level: 70 },
-        { name: 'MongoDB', level: 75 },
-      ],
-    },
-    {
-      category: 'Tools & Platforms',
-      color: 'from-blue-400 to-sky-500',
-      skills: [
-        { name: 'Power BI', level: 78 },
-        { name: 'Linux', level: 80 },
-        { name: 'GitHub', level: 85 },
-        { name: 'VS Code', level: 88 },
-        { name: 'Python IDLE', level: 82 },
-      ],
-    },
-    {
-      category: 'AI & Machine Learning',
+      category: 'Artificial Intelligence',
       color: 'from-teal-400 to-cyan-500',
       skills: [
-        { name: 'Machine Learning', level: 78 },
-        { name: 'LLMs (Groq/Gemini/OpenAI)', level: 82 },
-        { name: 'Agentic Frameworks', level: 75 },
-        { name: 'RAG (Retrieval-Augmented Gen)', level: 75 },
-        { name: 'AI Application Development', level: 80 },
+        { name: 'Generative AI', level: 85 },
+        { name: 'Prompt Engineering', level: 82 },
+        { name: 'AI Agents (Agentic AI)', level: 80 },
+        { name: 'NLP Fundamentals', level: 76 },
+        { name: 'LLMs', level: 82 },
+        { name: 'RAG', level: 80 },
       ],
     },
     {
-      category: 'Software & Database',
+      category: 'Web Development',
+      color: 'from-yellow-400 to-yellow-500',
+      skills: [
+        { name: 'HTML', level: 88 },
+        { name: 'CSS', level: 84 },
+        { name: 'React.js', level: 82 },
+        { name: 'Node.js', level: 78 },
+        { name: 'Express.js', level: 78 },
+        { name: 'FastAPI', level: 80 },
+      ],
+    },
+    {
+      category: 'Cloud & DevOps',
+      color: 'from-green-400 to-green-500',
+      skills: [
+        { name: 'AWS EC2', level: 85 },
+        { name: 'AWS S3 (Hosting & Replication)', level: 84 },
+        { name: 'AWS IAM', level: 80 },
+        { name: 'Security Groups & MFA', level: 80 },
+        { name: 'Lambda & Serverless', level: 78 },
+        { name: 'EBS, EFS & Elastic IP', level: 76 },
+        { name: 'CloudFormation', level: 74 },
+        { name: 'Lightsail', level: 72 },
+      ],
+    },
+    {
+      category: 'Databases',
       color: 'from-rose-400 to-red-500',
       skills: [
+        { name: 'MongoDB', level: 78 },
+        { name: 'SQL', level: 76 },
         { name: 'SQLite', level: 75 },
-        { name: 'Pandas', level: 78 },
-        { name: 'NumPy', level: 76 },
+      ],
+    },
+    {
+      category: 'Tools, Services & Concepts',
+      color: 'from-blue-400 to-sky-500',
+      skills: [
+        { name: 'Git & GitHub', level: 84 },
+        { name: 'VS Code', level: 88 },
         { name: 'Tableau', level: 72 },
-        { name: 'Power BI', level: 78 },
-        { name: 'SPSS', level: 70 },
+        { name: 'Excel', level: 78 },
+        { name: 'Amazon SNS', level: 72 },
+        { name: 'Amazon Lex', level: 70 },
+        { name: 'REST APIs', level: 84 },
+        { name: 'OOP & Data Structures', level: 78 },
+        { name: 'Authentication', level: 76 },
+        { name: 'API Development', level: 82 },
+        { name: 'NFS', level: 70 },
       ],
     },
   ];
@@ -132,7 +139,7 @@ export default function Skills() {
         <div className="mt-16">
           <h3 className="text-xl font-bold text-gray-800 mb-6 text-center">AI Tools & Assistants</h3>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-          {['HTML', 'Express.js', 'REST APIs', 'DBMS', 'Excel', 'MS Word', 'Robotics', 'ChatGPT', 'Bolt.ai', 'DeepSeek', 'Microsoft Copilot', 'Gemini AI', 'GitHub Copilot'].map(
+          {['ChatGPT', 'Gemini AI', 'GitHub Copilot', 'Microsoft Copilot', 'DeepSeek', 'Bolt.ai', 'Prompt Libraries', 'Jupyter Notebooks'].map(
             (tech, index) => (
               <div
                 key={index}
